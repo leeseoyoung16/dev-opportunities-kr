@@ -209,51 +209,6 @@
     "display_status": "open"
   },
   {
-    "id": "woowacourse",
-    "program_name": "우아한테크코스 (우테코)",
-    "category": "training",
-    "company_or_org": "우아한형제들 (배달의민족)",
-    "official_url": "https://www.woowacourse.io/",
-    "status": "recurring",
-    "job_area": [
-      "backend",
-      "frontend",
-      "mobile"
-    ],
-    "target": [
-      "student",
-      "graduate",
-      "job_seeker"
-    ],
-    "schedule_summary": "연 1회, 10개월",
-    "application_period": "매년 9~10월",
-    "program_period": "2월 ~ 11월",
-    "location": "서울",
-    "online_offline": "오프라인",
-    "paid_or_free": "무료",
-    "benefits": [
-      "전액 무료",
-      "우아한형제들 채용 우대",
-      "코드리뷰 문화"
-    ],
-    "tech_keywords": [
-      "Java",
-      "Spring",
-      "React",
-      "Android",
-      "TDD"
-    ],
-    "eligibility": [
-      "전공 무관",
-      "누구나"
-    ],
-    "summary": "배달의민족 운영. 백엔드(Java/Spring)·프론트·안드로이드 3개 트랙. 코드 품질·협업 특화.",
-    "http_status": 200,
-    "url_reachable": true,
-    "detected_status": "open",
-    "display_status": "open"
-  },
-  {
     "id": "cccr_sw",
     "program_name": "채용연계형 SW전문인재양성",
     "category": "hiring_linked_program",
@@ -926,6 +881,50 @@
     ],
     "summary": "현대차그룹 기아 SW/ICT 전환형 인턴. 6주 후 정규직 전환 심사. 연 2회.",
     "http_status": 0,
+    "url_reachable": false,
+    "detected_status": "unclear"
+  },
+  {
+    "id": "woowacourse",
+    "program_name": "우아한테크코스 (우테코)",
+    "category": "training",
+    "company_or_org": "우아한형제들 (배달의민족)",
+    "official_url": "https://www.woowacourse.io/",
+    "status": "recurring",
+    "job_area": [
+      "backend",
+      "frontend",
+      "mobile"
+    ],
+    "target": [
+      "student",
+      "graduate",
+      "job_seeker"
+    ],
+    "schedule_summary": "연 1회, 10개월",
+    "application_period": "매년 9~10월",
+    "program_period": "2월 ~ 11월",
+    "location": "서울",
+    "online_offline": "오프라인",
+    "paid_or_free": "무료",
+    "benefits": [
+      "전액 무료",
+      "우아한형제들 채용 우대",
+      "코드리뷰 문화"
+    ],
+    "tech_keywords": [
+      "Java",
+      "Spring",
+      "React",
+      "Android",
+      "TDD"
+    ],
+    "eligibility": [
+      "전공 무관",
+      "누구나"
+    ],
+    "summary": "배달의민족 운영. 백엔드(Java/Spring)·프론트·안드로이드 3개 트랙. 코드 품질·협업 특화.",
+    "http_status": 404,
     "url_reachable": false,
     "detected_status": "unclear"
   },
